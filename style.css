@@ -1,0 +1,39 @@
+body {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: rgb(142, 168, 209);
+    color: whitesmoke;
+    margin: 50px;
+    text-align: center;
+}
+
+h1 {
+    background-color: rgb(193, 222, 221);
+}
+
+p, ul, ol, table {
+    max-width: 600px;
+    margin: 0 auto 1em auto;
+    text-align: left;
+}
+
+table {
+    background-color: rgb(0, 0, 0);
+    color:green;
+    width: 60%;
+}
+
+th, td {
+    border: 1px dotted rgb(whitesmoke);
+}
+
+a {
+    color: wheat;
+}
+
+a:hover {
+    color: navy;
+}
+
+img {
+    width: 400px
+}
