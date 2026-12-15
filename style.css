@@ -9,9 +9,11 @@
 body {
     font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     background-color: var(--four);
+    background-image: url(bgyellow.jpg);
     color: var(--one);
     margin: 50px;
     text-align: center;
+    cursor: wait;
 }
 
 h1 {
@@ -35,7 +37,7 @@ th, td {
 }
 
 a {
-    color: wheat;
+    color: rgb(85, 85, 85);
 }
 
 a:hover {
@@ -43,5 +45,8 @@ a:hover {
 }
 
 img {
-    width: 400px
+    width: 400px;
+    border: 4px solid var(--two);
+    border-radius: 8px;
+    box-shadow: 4px 8px 40px;
 }
